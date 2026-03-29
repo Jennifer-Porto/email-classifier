@@ -1,0 +1,17 @@
+# Variáveis de ambiente
+.env
+
+#arquvos cache
+__pycache__/
+*.pyc
+
+# dependências
+venv/
+env/
+
+# Logs
+logs/*.log
+
+# Arquivos SO
+.DS_Store
+Thumbs.db
